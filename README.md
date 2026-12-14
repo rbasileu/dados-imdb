@@ -12,3 +12,8 @@ modificações realizadas no repositório.
 ## Autor
 
 Rivandré Basileu
+
+## Documentação da base de dados
+
+Consulte a [descrição da base de dados](docs/descricao_dados.md)
+para conhecer os campos e a estrutura do arquivo CSV.
